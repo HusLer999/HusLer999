@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=husler999&label=Profile%20views&color=0e75b6&style=flat" alt="husler999" /> </p>
 
-- 🔭 I’m currently studing Bsc.CSIT in CCT college**
+- 🔭 I’m currently studing Bsc.CSIT.**
 
 - 🌱 I’m currently learning **C++, Python, C,Php.**
 
