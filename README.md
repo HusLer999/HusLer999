@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently studing Bsc.CSIT.**
 
-- 🌱 I’m currently learning **C++, Python, C,Php.**
+- 🌱 I’m currently learning **C++, Python, C,Php , JavaScript ,React.**
 
 - 👯 I’m looking to collaborate on **any possible projects.**
 
